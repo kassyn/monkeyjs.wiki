@@ -17,4 +17,13 @@ You can add attributes to your component using the **data-name="value"** in the 
 <div data-component="my-example-color" data-color="blue"></div>
 ```
 
-The created attribute is automatically incorporated into your component.
+The created attribute is automatically incorporated into your component. Using pattern write of spinal-case.
+
+## Create elements
+To add elements to your component you must use the **data-element="my-element"**. The name of the element should serguir spinal-case standard. Follow the example:
+
+```html
+<div data-component="my-example-color" data-color="blue">
+    <p data-element="text">My first component.</p>
+</div>
+```
