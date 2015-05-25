@@ -8,4 +8,4 @@ You must first create your operating html of your component. Do the mapping of a
 <div data-component="my-example-color"></div>
 ```
 
-The name defined in data-component = "my-example-color" is the name of the constructor function. The naming rule in the component creation in the marking is the spinal-case.
+The name defined in data-component="my-example-color" is the name of the constructor function. The naming rule in the component creation in the marking is the spinal-case.
