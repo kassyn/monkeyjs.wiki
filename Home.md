@@ -4,7 +4,7 @@ Define namespaces for implementation of simple components. This project is ideal
 ## Create component
 You must first create your operating html of your component. Do the mapping of all the tags you will need. Example:
 
-´´´html
+```html
 <div data-component="my-example-color"></div>
 ```
 
