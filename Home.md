@@ -24,6 +24,8 @@ To add elements to your component you must use the **data-element="my-element"**
 
 ```html
 <div data-component="my-example-color" data-color="blue">
-    <p data-element="text">My first component.</p>
+    <p data-element="main-text">My first component.</p>
 </div>
 ```
+
+**main-text** will be a jQuery object that can be accessed within your component through the **this.elements** getting that way **this.elements.mainText**.
