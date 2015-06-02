@@ -29,3 +29,14 @@ To add elements to your component you must use the **data-element="my-element"**
 ```
 
 **main-text** will be a jQuery object that can be accessed within your component through the **this.elements** getting that way **this.elements.mainText**.
+
+## Add Events
+
+You can add events in your component. In your html add **data-action="my-event"**, is simple. Later we'll see as to create a function for this event
+
+```html
+<div data-component="my-example-color" data-color="blue">
+    <p data-element="main-text">My first component.</p>
+    <button type="button" data-action="change-color">Change Color Right Now</button>
+</div>
+```
